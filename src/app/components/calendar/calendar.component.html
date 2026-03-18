@@ -1,0 +1,30 @@
+<div class="p-8">
+  <div class="flex justify-between items-center mb-8 border-b border-ink pb-4">
+    <h1 class="text-4xl font-mono uppercase tracking-tighter">Reservations</h1>
+    <button class="bg-ink text-bg px-6 py-2 font-mono uppercase text-sm hover:opacity-90 transition-opacity">
+      New Booking
+    </button>
+  </div>
+
+  <div class="bg-white border border-ink p-4">
+    <full-calendar [options]="calendarOptions"></full-calendar>
+  </div>
+
+  <div class="mt-12">
+    <h2 class="col-header mb-4">Recent Activity</h2>
+    <div class="border-t border-ink">
+      <div class="data-row">
+        <div class="data-value">01</div>
+        <div class="font-bold">Meeting Room A</div>
+        <div class="data-value">14:00 - 15:00</div>
+        <div class="text-right italic">Approved</div>
+      </div>
+      <div class="data-row">
+        <div class="data-value">02</div>
+        <div class="font-bold">Conference Hall</div>
+        <div class="data-value">09:00 - 11:00</div>
+        <div class="text-right italic">Pending</div>
+      </div>
+    </div>
+  </div>
+</div>

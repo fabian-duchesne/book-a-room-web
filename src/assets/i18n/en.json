@@ -1,0 +1,14 @@
+{
+  "COMMON": {
+    "BOOKING": "Booking",
+    "ROOM": "Room",
+    "BUILDING": "Building",
+    "ACCOUNT": "Account",
+    "ADMIN": "Admin",
+    "NOTIFICATIONS": "Notifications"
+  },
+  "CALENDAR": {
+    "TITLE": "Booking Calendar",
+    "NEW_BOOKING": "New Booking"
+  }
+}
